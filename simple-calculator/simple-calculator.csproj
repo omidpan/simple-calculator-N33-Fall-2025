@@ -1,0 +1,21 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <RootNamespace>simple_calculator</RootNamespace>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Remove="CalculatorEngine.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="CalculatorEngine">
+      <HintPath>..\CalculatorEngine\bin\Debug\net8.0\CalculatorEngine.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+
+</Project>
